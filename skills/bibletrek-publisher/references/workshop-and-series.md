@@ -72,3 +72,5 @@ Use this guide whenever publishing a **new Workshop** (`Post`, Category `28`) or
      <div class="bt-hm-card"><div class="bt-hm-thumb"><img src="SERIES_BANNER_URL" alt="SERIES_ALT" width="1024" height="379" loading="lazy" /></div><div class="bt-hm-body"><div class="bt-hm-tag">SERIES_THEME_TAG</div><h3 class="bt-hm-h3"><a class="bt-hm-stretch" href="https://bibletrek4kids.com/SERIES_SLUG/">SERIES_TITLE</a></h3><p class="bt-hm-p">SERIES_DESCRIPTION</p><div class="bt-hm-cta">Explore Series &#8594;</div></div></div>
      ```
    * **Remember Evergreen Rule:** Never add `"9 Bible Workshop Series"` or `"X Workshops"` badges!
+4. **Add the New Series to the Top Navigation `TREKS` Dropdown (`Header Blocks Menu`, Menu ID `17`, Parent Item ID `1941`):**
+   * Call `wpcom/menu-items-create` with `menus: 17`, `parent: 1941`, `type: "post_type"`, `object: "page"`, `object_id: <SERIES_PAGE_ID>`, `menu_order: 3`, and `title: '<span class="fusion-megamenu-icon"><i class="glyphicon fa-<ICON> fas" aria-hidden="true"></i></span>SERIES_TITLE'` (e.g., `fa-gift`) so the new Series appears in the live **TREKS** dropdown with a matching FontAwesome icon.
